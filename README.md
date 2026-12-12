@@ -11,6 +11,10 @@
 
 A multi-file Roseram project workspace and desktop client. This is an independent Roseram project, not an official application from another AI or editor vendor. Existing upstream integrations and their licenses remain in `upstream/`.
 
+## Comparing editor and browser workflows
+
+Try one multi-file change and inspect its preview. If you depend on Cursor or GitHub Copilot for inline suggestions, evaluate that task separately from project review. [See the coding agent and technical SEO review checklist](https://github.com/roseramintelligence/roseram-preview/blob/main/docs/agentic-coding-and-seo-audits.md).
+
 ## Run the local application
 
 Requires Node.js 22 or later. Run `npm start`, then open the printed loopback URL. The editor, projects, imports, exports and HTML preview work without an account. Connect a Roseram developer key for model requests; the key stays in memory and is sent only to the local gateway and Roseram API. Developer API access and credits are required. `ROSERAM_API_KEY` can also be provided in the server environment. Never commit a key.
